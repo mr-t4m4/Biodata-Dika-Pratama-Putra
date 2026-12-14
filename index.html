@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biodata Diri - Dika Pratama Putra</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ===== HEADER ===== -->
+    <header id="atas" class="site-header">
+      <div class="container header-inner">
+        <div>
+          <p class="eyebrow">Biodata Diri</p>
+          <h1>Tamaaes._</h1>
+          <p class="tagline">Mahasiswa Teknologi Rekayasa Internet</p>
+        </div>
+        <div class="header-tools">
+          <p id="jam" class="jam" aria-live="polite">--:--:--</p>
+          <p id="tanggal" class="tanggal">Memuat tanggal...</p>
+          <button id="btnTema" class="btn" type="button" aria-pressed="false">
+            🌙 Mode gelap
+          </button>
+        </div>
+      </div>
+      <nav class="nav" aria-label="Navigasi utama">
+        <ul class="container">
+          <li><a href="#pribadi">Pribadi</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+          <li><a href="#keluarga">Keluarga</a></li>
+          <li><a href="#pendidikan">Pendidikan</a></li>
+          <li><a href="#organisasi">Organisasi</a></li>
+          <li><a href="#keahlian">Keahlian</a></li>
+          <li><a href="#pengalaman">Pengalaman</a></li>
+          <li><a href="#profil">Profil</a></li>
+          <li><a href="#hubungi">Hubungi Saya</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="container">
+      <!-- ===== DATA PRIBADI ===== -->
+      <section id="pribadi">
+        <h2>Data Pribadi</h2>
+        <article class="card pribadi-grid">
+          <figure class="foto">
+            <!-- Ganti img/foto.jpg dengan foto formal Anda -->
+            <img src="img/foto.jpg" />
+          </figure>
+          <dl class="data">
+            <div>
+              <dt>Nama lengkap</dt>
+              <dd>Dika Pratama Putra</dd>
+            </div>
+            <div>
+              <dt>Nama panggilan</dt>
+              <dd>Tama</dd>
+            </div>
+            <div>
+              <dt>Tempat lahir</dt>
+              <dd>Timika, Papua Tengah</dd>
+            </div>
+            <dd style="position: relative">
+              <button type="button" class="btn" id="btnLahir">
+                <span id="teksLahir">07/06/2007</span> 📅
+              </button>
+              <input
+                type="date"
+                id="birthDate"
+                value="2007-06-07"
+                tabindex="-1"
+                aria-hidden="true"
+                style="
+                  position: absolute;
+                  left: 0;
+                  bottom: 0;
+                  width: 1px;
+                  height: 1px;
+                  opacity: 0;
+                "
+              />
+            </dd>
+            <div>
+              <dt>Umur</dt>
+              <dd>
+                <span id="age">-</span><br /><small id="ageDetail">-</small>
+              </dd>
+            </div>
+            <div>
+              <dt>Jenis kelamin</dt>
+              <dd>Laki-laki</dd>
+            </div>
+            <div>
+              <dt>Agama</dt>
+              <dd>Islam</dd>
+            </div>
+            <div>
+              <dt>Kewarganegaraan</dt>
+              <dd>WNI</dd>
+            </div>
+            <div>
+              <dt>Golongan darah</dt>
+              <dd>O</dd>
+            </div>
+            <div>
+              <dt>Tinggi badan</dt>
+              <dd>170cm</dd>
+            </div>
+            <div>
+              <dt>Berat badan</dt>
+              <dd>75kg</dd>
+            </div>
+            <div>
+              <dt>Status pernikahan</dt>
+              <dd>Belum menikah</dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+
+      <!-- ===== ALAMAT & KONTAK ===== -->
+      <section id="kontak">
+        <h2>Alamat dan Kontak</h2>
+        <article class="card">
+          <dl class="data">
+            <div>
+              <dt>Alamat asal</dt>
+              <dd>
+                Jalan hasanuddin kelurahan karang senang,Distrik Kuala Kencana,
+                Kabupaten Mimika, Provinsi Papua Tengah, 99968
+              </dd>
+            </div>
+            <div>
+              <dt>Alamat domisili/kos</dt>
+              <dd>Jalan hasanuddin sp 3</dd>
+            </div>
+            <div>
+              <dt>Nomor HP/WhatsApp</dt>
+              <dd>0823-51**-5*7*</dd>
+            </div>
+            <div>
+              <dt>Email pribadi</dt>
+              <dd>dika62095@gmail.com</dd>
+            </div>
+            <div>
+              <dt>Email kampus</dt>
+              <dd>politeknikamamapare@gmail.com</dd>
+            </div>
+            <div>
+              <dt>Instagram</dt>
+              <dd>tamaaes._</dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd>mr-t4m4</dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+
+      <!-- ===== KELUARGA ===== -->
+      <section id="keluarga">
+        <h2>Data Keluarga</h2>
+        <article class="card">
+          <dl class="data">
+            <div>
+              <dt>Nama ayah</dt>
+              <dd>Didik Purwono</dd>
+            </div>
+            <div>
+              <dt>Pekerjaan ayah</dt>
+              <dd>Karyawan Swasta</dd>
+            </div>
+            <div>
+              <dt>Nama ibu</dt>
+              <dd>Sunarti</dd>
+            </div>
+            <div>
+              <dt>Pekerjaan ibu</dt>
+              <dd>IRT</dd>
+            </div>
+            <div>
+              <dt>Anak ke-</dt>
+              <dd>Pertama dari Dua bersaudara</dd>
+            </div>
+            <div>
+              <dt>Kontak wali</dt>
+              <dd>08**-****-****</dd>
+            </div>
+            <div>
+              <dt>Alamat orang tua</dt>
+              <dd>
+                Jalan hasanuddin kelurahan karang senang,Distrik Kuala Kencana,
+                Kabupaten Mimika, Provinsi Papua Tengah, 99968
+              </dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+
+      <!-- ===== PENDIDIKAN ===== -->
+      <section id="pendidikan">
+        <h2>Riwayat Pendidikan</h2>
+
+        <h3>Ringkasan</h3>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">
+              Ringkasan riwayat pendidikan
+            </caption>
+            <thead>
+              <tr>
+                <th scope="col">Jenjang</th>
+                <th scope="col">Sekolah</th>
+                <th scope="col">Masuk</th>
+                <th scope="col">Lulus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>TK / PAUD</td>
+                <td>TKIT AL-FALAH</td>
+                <td>2010</td>
+                <td>2012</td>
+              </tr>
+              <tr>
+                <td>SD / MI</td>
+                <td>SDIT AL-FALAH</td>
+                <td>2012</td>
+                <td>2019</td>
+              </tr>
+              <tr>
+                <td>SMP / MTs</td>
+                <td>SMP MA'ARIF NU</td>
+                <td>2019</td>
+                <td>2022</td>
+              </tr>
+              <tr>
+                <td>SMA / SMK</td>
+                <td>SMKS YPMNU TIK BINA WANITA</td>
+                <td>2022</td>
+                <td>2025</td>
+              </tr>
+              <tr>
+                <td>Perguruan tinggi</td>
+                <td>Politeknik Amamapare Timika</td>
+                <td>2026</td>
+                <td>Aktif</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>Timeline</h3>
+        <ol class="timeline">
+          <li><span class="tahun">2010</span><strong>TK / PAUD</strong></li>
+          <li><span class="tahun">2012</span><strong>SD / MI</strong></li>
+          <li><span class="tahun">2019</span><strong>SMP / MTs</strong></li>
+          <li>
+            <span class="tahun">2022</span><strong>SMA / SMK</strong> - Rekayasa
+            Perangkat Lunak
+          </li>
+          <li>
+            <span class="tahun">2026</span
+            ><strong>Politeknik Amamapare Timika</strong> - Teknologi Rekayasa
+            Internet
+          </li>
+        </ol>
+
+        <h3>Detail per jenjang</h3>
+        <div class="tabs" role="tablist" aria-label="Detail pendidikan">
+          <button
+            class="tab aktif"
+            role="tab"
+            aria-selected="true"
+            data-tab="tk"
+          >
+            TK/PAUD
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="sd">
+            SD/MI
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="smp">
+            SMP/MTs
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="sma">
+            SMA/SMK
+          </button>
+          <button class="tab" role="tab" aria-selected="false" data-tab="pt">
+            Perguruan Tinggi
+          </button>
+        </div>
+
+        <article id="tab-tk" class="panel card aktif" role="tabpanel">
+          <dl class="data">
+            <div>
+              <dt>Nama TK/RA/PAUD</dt>
+              <dd>TKIT AL-FALAH</dd>
+            </div>
+            <div>
+              <dt>Kota/kabupaten</dt>
+              <dd>MIMIKA</dd>
+            </div>
+            <div>
+              <dt>Tahun masuk dan lulus</dt>
+              <dd>2011-2013</dd>
+            </div>
+          </dl>
+        </article>
+        <article id="tab-sd" class="panel card" role="tabpanel">
+          <dl class="data">
+            <div>
+              <dt>Nama sekolah</dt>
+              <dd>SDIT AL-FALAH</dd>
+            </div>
+            <div>
+              <dt>Alamat sekolah</dt>
+              <dd>Jalan Agimuga Mile 32</dd>
+            </div>
+            <div>
+              <dt>Tahun masuk dan lulus</dt>
+              <dd>2013-2019</dd>
+            </div>
+          </dl>
+        </article>
+        <article id="tab-smp" class="panel card" role="tabpanel">
+          <dl class="data">
+            <div>
+              <dt>Nama sekolah</dt>
+              <dd>SMP MA'ARIF NU</dd>
+            </div>
+            <div>
+              <dt>Alamat sekolah</dt>
+              <dd>Jalan SunanKalijaga SP3</dd>
+            </div>
+            <div>
+              <dt>Tahun masuk dan lulus</dt>
+              <dd>2019-2021</dd>
+            </div>
+            <div>
+              <dt>Ekstrakurikuler</dt>
+              <dd>DrumBand</dd>
+            </div>
+          </dl>
+        </article>
+        <article id="tab-sma" class="panel card" role="tabpanel">
+          <dl class="data">
+            <div>
+              <dt>Nama sekolah</dt>
+              <dd>SMKS YPMNU TIK MIMIKA</dd>
+            </div>
+            <div>
+              <dt>Jurusan/peminatan</dt>
+              <dd>Rekayasa Perangkat Lunak</dd>
+            </div>
+            <div>
+              <dt>Alamat sekolah</dt>
+              <dd>Gang bahagia Nawaripi dalam</dd>
+            </div>
+            <div>
+              <dt>Tahun masuk dan lulus</dt>
+              <dd>2022-2025</dd>
+            </div>
+            <div>
+              <dt>Tempat PKL/prakerin</dt>
+              <dd>Teknisi All Service</dd>
+            </div>
+          </dl>
+        </article>
+        <article id="tab-pt" class="panel card" role="tabpanel">
+          <dl class="data">
+            <div>
+              <dt>Nama perguruan tinggi</dt>
+              <dd>Politeknik Amamapare Timika</dd>
+            </div>
+            <div>
+              <dt>Fakultas</dt>
+              <dd>Teknik</dd>
+            </div>
+            <div>
+              <dt>Program studi</dt>
+              <dd>Teknologi Rekayasa Internet</dd>
+            </div>
+            <div>
+              <dt>Jenjang</dt>
+              <dd>D4</dd>
+            </div>
+            <div>
+              <dt>NIM</dt>
+              <dd>2658***40*3</dd>
+            </div>
+            <div>
+              <dt>Angkatan dan semester</dt>
+              <dd>2026 / Semester 1</dd>
+            </div>
+            <div>
+              <dt>Dosen pembimbing akademik</dt>
+              <dd>Syawal Aprian S.kom M.kom</dd>
+            </div>
+            <div>
+              <dt>Status</dt>
+              <dd>Aktif</dd>
+            </div>
+            <div>
+              <dt>IPK sementara</dt>
+              <dd>Belum ada</dd>
+            </div>
+            <div>
+              <dt>Mata kuliah favorit</dt>
+              <dd>Belum ada</dd>
+            </div>
+            <div>
+              <dt>Rencana topik tugas akhir</dt>
+              <dd>Belum ada</dd>
+            </div>
+            <div>
+              <dt>Target lulus</dt>
+              <dd>2030</dd>
+            </div>
+          </dl>
+        </article>
+      </section>
+
+      <!-- ===== ORGANISASI, PRESTASI ===== -->
+      <section id="organisasi">
+        <h2>Organisasi, Prestasi, dan Sertifikasi</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Organisasi dan kepanitiaan</h3>
+            <ul>
+              <li>PSNU Pagar Nusa - PJ Dokumentasi, 2024-2027</li>
+              <li>Banser - Anggota, 2022-sekarang</li>
+              <li>Panitia Wisuda Pesantren - Anggota Dokumentasi, 2026</li>
+            </ul>
+          </article>
+          <article class="card">
+            <h3>Prestasi dan sertifikasi</h3>
+            <ul>
+              <li>Belum ada</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== KEAHLIAN ===== -->
+      <section id="keahlian">
+        <h2>keahlian bahasa</h2>
+        <div class="grid-2">
+          <article class="card">
+            <h3>Hard skill</h3>
+            <ul id="daftarSkill" class="skill-list"></ul>
+          </article>
+          <article class="card">
+            <h3>Soft skill, bahasa, dan perangkat lunak</h3>
+            <p>
+              <strong>Soft skill:</strong> komunikasi, kerja tim, belajar
+              mandiri
+            </p>
+            <p>
+              <strong>Bahasa:</strong> Indonesia (aktif), Inggris (pasif/dasar)
+            </p>
+            <p><strong>Perangkat lunak:</strong> VS Code(dasar)</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== PENGALAMAN ===== -->
+      <section id="pengalaman">
+        <h2>Pengalaman</h2>
+        <ul class="grid-3 plain">
+          <li class="card">
+            <h3>Magang / kerja paruh waktu</h3>
+            <p>Magang di Teknisi All Service (4 bulan)</p>
+          </li>
+          <li class="card">
+            <h3>Kegiatan sosial/relawan</h3>
+            <p>IRMAS (Ikatan Remaja Masjid) Masjid Al-Fattah</p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- ===== PROFIL ===== -->
+      <section id="profil">
+        <h2>Profil Pribadi</h2>
+        <article class="card">
+          <ul>
+            <li>
+              <strong>Hobi dan minat:</strong> Perkembangan Program dan IoT
+            </li>
+            <li><strong>Motto hidup:</strong> Beribadah, Belajar, Bersyukur</li>
+            <li><strong>Cita-cita:</strong> Profesional IT</li>
+            <li><strong>Kelebihan:</strong> tekun belajar hal baru.</li>
+            <li>
+              <strong>Ingin diperbaiki:</strong> terkadang Kurang bertanggung
+              jawab
+            </li>
+          </ul>
+          <p class="deskripsi">
+            Saya Dika Pratama Putra, mahasiswa Teknologi Rekayasa Internet di
+            Politeknik Amamapare Timika. Saya tertarik pada IoT, keamanan siber,
+            dan pemrograman. Saya ingin terus belajar dan membangun karya yang
+            bermanfaat bagi masyarakat Papua.
+          </p>
+        </article>
+      </section>
+
+      <!-- ===== FORM HUBUNGI SAYA ===== -->
+      <section id="hubungi">
+        <h2>Hubungi Saya</h2>
+        <form id="formKontak" class="card form" novalidate>
+          <label for="nama">Nama</label>
+          <input type="text" id="nama" name="nama" placeholder="Nama Anda" />
+          <label for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="nama@email.com"
+          />
+          <label for="subjek">Subjek</label>
+          <input
+            type="text"
+            id="subjek"
+            name="subjek"
+            placeholder="Subjek pesan"
+          />
+          <label for="pesan">Pesan</label>
+          <textarea
+            id="pesan"
+            name="pesan"
+            rows="4"
+            placeholder="Tulis pesan Anda"
+          ></textarea>
+          <p
+            id="pesanForm"
+            class="pesan-form"
+            role="alert"
+            aria-live="assertive"
+          ></p>
+          <button class="btn btn-primary" type="submit">Kirim pesan</button>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          &copy; 2026 Dika Pratama Putra &bull; Teknologi Rekayasa Internet,
+          Politeknik Amamapare Timika
+        </p>
+      </div>
+    </footer>
+
+    <button
+      id="btnAtas"
+      class="btn-atas"
+      type="button"
+      aria-label="Kembali ke atas"
+    >
+      ↑
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
